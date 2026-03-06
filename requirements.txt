@@ -1,0 +1,6 @@
+ipdb
+strands-agents[openai, gemini]
+strands-agents-tools
+strands-agents-builder
+python-dotenv
+playwright
